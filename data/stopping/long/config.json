@@ -1,0 +1,18 @@
+{
+  "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "runtime": "llama.cpp b13683",
+  "name": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "generation": {
+    "n_predict": 256,
+    "temperature": 0,
+    "seed": 42,
+    "cache_prompt": false,
+    "stop": [
+      "<|im_end|>",
+      "<|im_start|>"
+    ],
+    "stream": false
+  },
+  "questions": "9a079865f984ecedcae0dc71dcb11fc815519b587ac85d59dced0d62b2ffb933",
+  "model": "c2aa7b68cf50c325274f916e01edd9fc849d164ab0fba5bfa6cd6f9cdad90e63"
+}

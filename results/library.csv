@@ -1,0 +1,25 @@
+﻿id,title,source,method,filter,candidates,good_pct,leak_pct,fixed_pct,broken_pct,swapped_pct,file
+A1,随机选一,all,pair_random,,2.0,41.391941,17.802198,,,,experiments/results/metrics.csv
+A2,问号优先,all,pair_question,,2.0,46.166056,14.322344,,,,experiments/results/metrics.csv
+A3,按来源历史合格率,all,pair_source,,2.0,52.385836,14.236874,,,,experiments/results/metrics.csv
+A4,回复合格分,all,two,,2.0,52.4884,12.234432,0.0,0.0,0.0,experiments/results/metrics.csv
+B1,随机分配追加,all,random30,,2.3,53.844298,11.23663,2.819927,1.464029,10.0,experiments/results/metrics.csv
+B2,低分优先，分高就换,all,low30,,2.3,55.356386,9.651184,5.384029,2.516044,18.151209,experiments/results/metrics.csv
+B3,低分优先，固定门槛,all,margin10,,2.3,55.176264,9.814994,4.471893,1.784029,13.643956,experiments/results/metrics.csv
+B4,低分优先，动态替换,all,dynamic_1.5,,2.3,55.910169,9.328181,4.564723,1.142955,12.530761,experiments/results/metrics.csv
+B5,匹配替换量的批量排序,all,dynamic_matched,,2.3,55.88022,9.28591,4.794041,1.402222,13.643956,experiments/results/metrics.csv
+B6,泄题风险优先，动态替换,all,leak_priority_1,,2.3,56.069149,8.494847,4.701416,1.120667,12.84609,experiments/results/metrics.csv
+R1,每题三条,all,three,,3.0,57.008059,8.908425,9.399756,4.880098,33.333333,experiments/results/metrics.csv
+R2,可指定来源，合格优先,all,free_good,,1.0,62.051282,17.435897,,,,experiments/results/metrics.csv
+R3,可指定来源，合格减泄题,all,free_cautious,,1.0,53.846154,4.0,,,,experiments/results/metrics.csv
+C1,三候选风险比较,all,gate_abc,scheduler=low,2.3,56.013822,9.060757,4.838339,1.312918,13.889973,experiments/rerank_results/metrics.csv
+C2,列表重排,all,list,scheduler=low,2.3,55.829071,8.955686,5.672617,2.331946,19.196466,experiments/rerank_results/metrics.csv
+C3,泄题风险优先，三候选比较,all,gate_abc,scheduler=leak features=base,2.3,56.276345,8.027937,5.100635,1.31269,14.460264,experiments/aux_results/metrics.csv
+C4,同 C3，加两项辅助分,all,gate_abc,scheduler=leak features=both,2.3,56.461644,7.944283,5.291795,1.318551,14.742103,experiments/aux_results/metrics.csv
+C5,同 C3，仅加识别分,all,gate_abc,scheduler=leak features=id,2.3,56.474636,7.944283,5.293065,1.30683,14.648233,experiments/aux_results/metrics.csv
+D1a,固定门槛,MathDial,margin10,,2.286765189,54.784368,4.767948,3.910542,2.150805,13.548243,experiments/results/metrics.csv
+D1b,动态替换,MathDial,dynamic_1.5,,2.286765189,55.601261,4.660755,3.931113,1.354483,11.556508,experiments/results/metrics.csv
+D2a,固定门槛,Bridge,margin10,,2.338380952,56.312762,24.451429,6.09981,0.720381,13.921524,experiments/results/metrics.csv
+D2b,动态替换,Bridge,dynamic_1.5,,2.338380952,56.806,22.863714,6.402191,0.529524,15.356095,experiments/results/metrics.csv
+D3a,固定门槛,all,margin10,,2.3,54.883208,9.930226,4.302155,1.81995,13.375238,experiments/results/deduplicated.csv
+D3b,动态替换,all,dynamic_1.5,,2.3,55.519312,9.521303,4.253668,1.135358,12.044438,experiments/results/deduplicated.csv

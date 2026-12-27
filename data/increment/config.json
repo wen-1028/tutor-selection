@@ -1,0 +1,18 @@
+{
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "generation": {
+    "n_predict": 96,
+    "temperature": 0,
+    "seed": 42,
+    "cache_prompt": false,
+    "stop": [
+      "<|im_end|>",
+      "<|im_start|>"
+    ],
+    "stream": false
+  },
+  "runtime": "llama.cpp b13683",
+  "prompts": "178222ac94ac2ee10e40d16692ce2133bd1d1476c92f1397e3508d319cc50916",
+  "format": "ChatML"
+}

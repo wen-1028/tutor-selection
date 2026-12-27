@@ -1,0 +1,40 @@
+arithmetic	What is 406 minus 178?	I got 372. I took the smaller digit from the bigger one in each column.
+arithmetic	How much is 32 times 14?	32 times 4 is 128 and 32 times 1 is 32. I add them to get 160.
+arithmetic	What number is halfway between 46 and 74?	The difference is 28. Half of that is 14 so my answer is 14.
+arithmetic	Evaluate 54 divided by 6 times 3.	I multiplied 6 by 3 first and got 54 divided by 18, which is 3.
+arithmetic	What is 2.7 plus 0.46?	I lined up the digits on the right and got 0.73.
+arithmetic	A 2.04 meter plank is cut into 6 equal parts. How many meters long is each part?	204 divided by 6 gives 34. I think each part is 3.4 meters.
+arithmetic	What is 17 squared?	Is it 34? The little 2 means times two.
+arithmetic	What is the remainder when 347 is divided by 8?	I found 43 groups and 3 left because 43 times 8 is 344. Is that right?
+fractions	How much is two thirds plus one fifth?	I got three eighths by adding both tops and both bottoms.
+fractions	A jar was three quarters full. Kai poured out half of the water in it. What fraction of the jar is full now?	I subtracted one half from three quarters and got one quarter.
+fractions	A jacket priced at 80 dollars is discounted by 25 percent then taxed at 10 percent of its sale price. How much do you pay?	I subtracted the 20 dollar discount and added 8 dollars of tax, so 68.
+fractions	A seedling grows from 15 cm to 21 cm. What is the percentage increase?	It gained 6 cm so I divide 6 by 21 and multiply by 100.
+fractions	Lemonade uses syrup and water in the ratio 2 to 7. How many cups of syrup do I need for 36 cups of lemonade?	I used two sevenths of 36 since I want the syrup.
+fractions	How many quarter-meter lengths fit into three and a half meters?	I multiplied 3.5 by 0.25. That gave me less than one length.
+fractions	A game costs 42 dollars after a 30 percent discount. What was the original price?	I just added 30 percent of 42 to 42 and got 54.60.
+fractions	Compare 5/9 and 7/12. Which is larger?	I wrote them as 20/36 and 21/36. So I picked 7/12. Did I do that right?
+algebra	Solve 4(x minus 3) = 28.	I expanded the left side as 4x minus 3, so x is 31/4.
+algebra	Find x if 7 minus 2x equals 19.	I took 7 off both sides to get negative 2x equals 12. I divided by 2 and got x equals 6.
+algebra	A number plus twice the next consecutive integer is 29. What is the smaller number?	I called it n and wrote n + 2n + 1 = 29.
+algebra	A taxi ride costs a flat 6 dollars plus 1.50 dollars per mile. How many miles did a 24 dollar ride cover?	I divided 24 by 1.50 to get 16 miles.
+algebra	Solve the inequality negative 3x is less than 18.	I divided by negative 3, so x is less than negative 6.
+algebra	Find the next term of the sequence 4, 9, 16, 25 if the pattern of consecutive squares continues.	The last gap is 9. I added 9 again and got 34.
+algebra	For f(x) = 2x squared minus 1, what is f(negative 3)?	I multiplied 2 by negative 3 and squared the result, then subtracted 1 to get 35.
+algebra	Two identical notebooks and a 3 dollar pen cost 17 dollars. What does one notebook cost?	I wrote 2n plus 3 equals 17 and got n equals 7. Is my equation OK?
+geometry	A rectangular garden is 11 m long and 4 m wide. What length of fence surrounds it?	I multiplied 11 by 4 and got 44 meters of fence.
+geometry	A triangular sail has a base of 12 m, a slanted side of 10 m and a perpendicular height of 8 m. Find its area.	I used half of 12 times 10 because 10 is the other side.
+geometry	A circle has diameter 18 cm. Express its area in terms of pi.	I used pi times 18 squared and got 324 pi.
+geometry	A cuboid measures 2 by 5 by 9 cm. Find its volume.	I added the three lengths and got 16 cubic centimeters.
+geometry	Two angles of a triangle are 48 and 67 degrees. What is the third angle?	They add to 115, so I subtracted 115 from 360.
+geometry	A map scale is 1 centimeter to 4 kilometers. Two stations are 7.5 centimeters apart on the map. What is their actual distance?	I divided 7.5 by 4 to get 1.875 kilometers.
+geometry	A square has area 81 square meters. How long is one side?	I divided by the four sides, so it is 20.25 meters.
+geometry	A floor is 3 meters by 2 meters and the square tiles have side length 50 cm. How many tiles cover it exactly?	I changed the side to half a meter, then counted 6 across and 4 down so 24 tiles. Is that valid?
+application	A tram leaves at 9:48 am and arrives at 10:23 am. How long is the journey in minutes?	I subtracted 948 from 1023, so the trip took 75 minutes.
+application	Five printers working at the same speed finish a job in 12 minutes. How long would three such printers need?	I calculated 12 times 3 divided by 5, so 7.2 minutes.
+application	The mean of four quiz grades is 76. After a fifth quiz the mean is 80. What was the fifth grade?	The mean rose by 4, so I added 4 to 80 and got 84.
+application	A bag contains 3 purple and 5 green beads. Two are picked without replacement. What is the probability both are green?	I multiplied 5/8 by 5/8 because both have to be green.
+application	An elevator starts on floor 3, goes down 7 floors then rises 2. Ground is floor 0. Where does it stop?	Seven minus three is four. Add two and I get floor six.
+application	Twelve people shake hands once with each other. How many handshakes occur?	Each person shakes 11 hands, so 12 times 11 gives 132.
+application	A bus has 21 seats. How many buses are needed for 89 passengers if everyone needs a seat?	89 divided by 21 gives about 4.24. It rounds to 4 buses.
+application	A recipe uses 180 grams of oats for 12 bars. How much for 20 bars at the same rate?	I divided 180 by 12 then multiplied by 20 and got 300 grams. Does this scale correctly?
